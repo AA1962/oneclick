@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ONECLICK - Profesionales a domicilio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">ONE<span>CLICK</span></div>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Buscar</a></li>
+                <li><a href="#" class="btn-login">Iniciar Sesión</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <h1>Encuentra un profesional cerca de ti</h1>
+        <p>Reparaciones y servicios a domicilio en un solo clic.</p>
+        
+        <div class="search-container">
+            <select id="categorySelect">
+                <option value="todos">Todas las categorías</option>
+                <option value="fontanero">Fontanero</option>
+                <option value="electricista">Electricista</option>
+                <option value="jardinero">Jardinero</option>
+            </select>
+            <button onclick="filterProfessionals()"><i class="fas fa-search"></i> Buscar</button>
+        </div>
+    </section>
+
+    <main>
+        <h2 id="results-title">Profesionales disponibles</h2>
+        <div class="profesionales-grid" id="profesionalesGrid">
+            
+        </div>
+    </main>
+
+
+    <div id="requestModal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h3>Solicitar Intervención</h3>
+            <form id="requestForm">
+                <p>Enviar solicitud a: <strong id="profName"></strong></p>
+                <textarea placeholder="Describe el problema (ej: fuga de agua en cocina)..." required></textarea>
+                <button type="submit" class="btn-send">Enviar Solicitud</button>
+            </form>
+            <div id="successMessage" style="display:none; color: green; margin-top: 10px;">
+                <i class="fas fa-check-circle"></i> ¡Solicitud enviada con éxito!
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 ONECLICK - Tu solución rápida para el hogar.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
